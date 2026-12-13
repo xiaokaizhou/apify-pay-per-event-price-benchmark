@@ -1,0 +1,212 @@
+[
+ {
+  "slug": "remote-jobs-aggregator-remotive-arbeitnow",
+  "actor_id": "zeFSU06zS6aKIPsEp",
+  "title": "Remote Jobs Aggregator (Remotive, Arbeitnow & Jobicy)",
+  "store_url": "https://apify.com/mr.xiao/remote-jobs-aggregator-remotive-arbeitnow",
+  "pricing_model": "PAY_PER_EVENT",
+  "event_title": "Remote job extracted",
+  "usd_per_1k": {
+   "FREE": 0.55,
+   "BRONZE": 0.495,
+   "SILVER": 0.451,
+   "GOLD": 0.396
+  }
+ },
+ {
+  "slug": "hacker-news-jobs-posts-comments-scraper",
+  "actor_id": "Was8ThPbMbar6VUhT",
+  "title": "Hacker News Posts, Who Is Hiring Jobs & Comments",
+  "store_url": "https://apify.com/mr.xiao/hacker-news-jobs-posts-comments-scraper",
+  "pricing_model": "PAY_PER_EVENT",
+  "event_title": "Hacker News item extracted",
+  "usd_per_1k": {
+   "FREE": 0.25,
+   "BRONZE": 0.225,
+   "SILVER": 0.205,
+   "GOLD": 0.18
+  }
+ },
+ {
+  "slug": "evm-token-honeypot-dex-liquidity-scanner",
+  "actor_id": "NUaWMi8FfuvNsT33L",
+  "title": "EVM Token Honeypot, Tax & DEX Liquidity Scanner",
+  "store_url": "https://apify.com/mr.xiao/evm-token-honeypot-dex-liquidity-scanner",
+  "pricing_model": "PAY_PER_EVENT",
+  "event_title": "Token audited",
+  "usd_per_1k": {
+   "FREE": 0.5,
+   "BRONZE": 0.45,
+   "SILVER": 0.41,
+   "GOLD": 0.36
+  }
+ },
+ {
+  "slug": "domain-dns-spf-dmarc-ssl-security-auditor",
+  "actor_id": "astv3bpyDcleIgRZI",
+  "title": "Bulk Domain DNS, SPF, DMARC & Security Auditor",
+  "store_url": "https://apify.com/mr.xiao/domain-dns-spf-dmarc-ssl-security-auditor",
+  "pricing_model": "PAY_PER_EVENT",
+  "event_title": "Domain audited",
+  "usd_per_1k": {
+   "FREE": 0.45,
+   "BRONZE": 0.405,
+   "SILVER": 0.369,
+   "GOLD": 0.324
+  }
+ },
+ {
+  "slug": "github-repo-contributors-leads-extractor",
+  "actor_id": "ymdgDctLXdGKfFfsr",
+  "title": "GitHub Repo Contributors & Dev Leads Extractor",
+  "store_url": "https://apify.com/mr.xiao/github-repo-contributors-leads-extractor",
+  "pricing_model": "PAY_PER_EVENT",
+  "event_title": "Developer profile extracted",
+  "usd_per_1k": {
+   "FREE": 0.6,
+   "BRONZE": 0.61,
+   "SILVER": 0.56,
+   "GOLD": 0.49
+  }
+ },
+ {
+  "slug": "sec-edgar-insider-form4-8k-filings-tracker",
+  "actor_id": "2QcoZIVguuHjnaVja",
+  "title": "SEC EDGAR Form 4 Insider & 8-K Filings Tracker",
+  "store_url": "https://apify.com/mr.xiao/sec-edgar-insider-form4-8k-filings-tracker",
+  "pricing_model": "PAY_PER_EVENT",
+  "event_title": "SEC filing extracted",
+  "usd_per_1k": {
+   "FREE": 0.7,
+   "BRONZE": 0.63,
+   "SILVER": 0.574,
+   "GOLD": 0.504
+  }
+ },
+ {
+  "slug": "shopify-store-products-prices-scraper",
+  "actor_id": "SWCSKxRMPe9NnUb2R",
+  "title": "Shopify Store Products, Prices & Variants Scraper",
+  "store_url": "https://apify.com/mr.xiao/shopify-store-products-prices-scraper",
+  "pricing_model": "PAY_PER_EVENT",
+  "event_title": "Shopify product extracted",
+  "usd_per_1k": {
+   "FREE": 0.45,
+   "BRONZE": 0.405,
+   "SILVER": 0.369,
+   "GOLD": 0.324
+  }
+ },
+ {
+  "slug": "website-email-phone-social-tech-extractor",
+  "actor_id": "n2WBk3NVjpJhWpFiQ",
+  "title": "Website Email, Phone, Social & Tech Stack Finder",
+  "store_url": "https://apify.com/mr.xiao/website-email-phone-social-tech-extractor",
+  "pricing_model": "PAY_PER_EVENT",
+  "event_title": "Website contact & tech profile enriched",
+  "usd_per_1k": {
+   "FREE": 0.8,
+   "BRONZE": 0.72,
+   "SILVER": 0.656,
+   "GOLD": 0.576
+  }
+ },
+ {
+  "slug": "ats-jobs-scraper-greenhouse-lever-ashby",
+  "actor_id": "yHdKhO1jcrZhaIspx",
+  "title": "Greenhouse, Lever & Ashby ATS Jobs Scraper",
+  "store_url": "https://apify.com/mr.xiao/ats-jobs-scraper-greenhouse-lever-ashby",
+  "pricing_model": "PAY_PER_EVENT",
+  "event_title": "Job listing extracted",
+  "usd_per_1k": {
+   "FREE": 0.9,
+   "BRONZE": 0.81,
+   "SILVER": 0.738,
+   "GOLD": 0.648
+  }
+ },
+ {
+  "slug": "bulk-email-verifier-mx-spf-dmarc",
+  "actor_id": "rfqgG146HJ5VbZw97",
+  "title": "Bulk Email Verifier & Validator (MX, SPF, DMARC)",
+  "store_url": "https://apify.com/mr.xiao/bulk-email-verifier-mx-spf-dmarc",
+  "pricing_model": "PAY_PER_EVENT",
+  "event_title": "Email verified",
+  "usd_per_1k": {
+   "FREE": 0.49,
+   "BRONZE": 0.441,
+   "SILVER": 0.402,
+   "GOLD": 0.353
+  }
+ },
+ {
+  "slug": "eu-vies-vat-iban-invoice-validator",
+  "actor_id": "9ITxBEuFRavMboWGc",
+  "title": "EU VIES VAT, IBAN & Invoice Compliance Check",
+  "store_url": "https://apify.com/mr.xiao/eu-vies-vat-iban-invoice-validator",
+  "pricing_model": "PAY_PER_EVENT",
+  "event_title": "VAT/IBAN/Invoice verified",
+  "usd_per_1k": {
+   "FREE": 3.0,
+   "BRONZE": 2.7,
+   "SILVER": 2.46,
+   "GOLD": 2.16
+  }
+ },
+ {
+  "slug": "ai-agent-x402-mcp-llms-txt-auditor",
+  "actor_id": "SvJB3kNXjcRfNXeMS",
+  "title": "AI Crawler, llms.txt & x402 Readiness Audit",
+  "store_url": "https://apify.com/mr.xiao/ai-agent-x402-mcp-llms-txt-auditor",
+  "pricing_model": "PAY_PER_EVENT",
+  "event_title": "Domain readiness audited",
+  "usd_per_1k": {
+   "FREE": 5.0,
+   "BRONZE": 4.5,
+   "SILVER": 4.1,
+   "GOLD": 3.6
+  }
+ },
+ {
+  "slug": "osv-kev-sbom-supply-chain-auditor",
+  "actor_id": "WQFOUkm6FTiUXQcS7",
+  "title": "SBOM & Dependency Security Auditor (OSV+KEV)",
+  "store_url": "https://apify.com/mr.xiao/osv-kev-sbom-supply-chain-auditor",
+  "pricing_model": "PAY_PER_EVENT",
+  "event_title": "SBOM manifest audited",
+  "usd_per_1k": {
+   "FREE": 4.0,
+   "BRONZE": 3.6,
+   "SILVER": 3.28,
+   "GOLD": 2.88
+  }
+ },
+ {
+  "slug": "sec-edgar-xbrl-financials-ratios",
+  "actor_id": "NRJvsag4phwFc2Xyt",
+  "title": "SEC EDGAR XBRL Company Financials & Ratios",
+  "store_url": "https://apify.com/mr.xiao/sec-edgar-xbrl-financials-ratios",
+  "pricing_model": "PAY_PER_EVENT",
+  "event_title": "Company financials extracted",
+  "usd_per_1k": {
+   "FREE": 2.5,
+   "BRONZE": 2.49,
+   "SILVER": 2.24,
+   "GOLD": 1.99
+  }
+ },
+ {
+  "slug": "iso-20022-xml-payment-validator",
+  "actor_id": "HWnhSWarKemEoyKBn",
+  "title": "ISO 20022 XML Payment & Statement Validator",
+  "store_url": "https://apify.com/mr.xiao/iso-20022-xml-payment-validator",
+  "pricing_model": "PAY_PER_EVENT",
+  "event_title": "Payment message validated",
+  "usd_per_1k": {
+   "FREE": 4.0,
+   "BRONZE": 3.6,
+   "SILVER": 3.28,
+   "GOLD": 2.88
+  }
+ }
+]
