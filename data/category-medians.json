@@ -1,0 +1,167 @@
+[
+ {
+  "our_slug": "ats-jobs-scraper-greenhouse-lever-ashby",
+  "category": "ats-jobs-scraper",
+  "our_usd_per_1k_gold": 0.65,
+  "our_usd_per_1k_free": 0.9,
+  "store_pool_size": 18,
+  "store_median_usd_per_1k": 1.43,
+  "store_min_usd_per_1k": 0.4,
+  "we_are_below_median": true,
+  "competitors_cheaper_than_us": 2
+ },
+ {
+  "our_slug": "bulk-email-verifier-mx-spf-dmarc",
+  "category": "bulk-email-verifier",
+  "our_usd_per_1k_gold": 0.35,
+  "our_usd_per_1k_free": 0.49,
+  "store_pool_size": 19,
+  "store_median_usd_per_1k": 0.7,
+  "store_min_usd_per_1k": 0.25,
+  "we_are_below_median": true,
+  "competitors_cheaper_than_us": 2
+ },
+ {
+  "our_slug": "domain-dns-spf-dmarc-ssl-security-auditor",
+  "category": "domain-dns-auditor",
+  "our_usd_per_1k_gold": 0.32,
+  "our_usd_per_1k_free": 0.45,
+  "store_pool_size": 6,
+  "store_median_usd_per_1k": 1.3,
+  "store_min_usd_per_1k": 0.375,
+  "we_are_below_median": true,
+  "competitors_cheaper_than_us": 0
+ },
+ {
+  "our_slug": "evm-token-honeypot-dex-liquidity-scanner",
+  "category": "evm-token-scanner",
+  "our_usd_per_1k_gold": 0.36,
+  "our_usd_per_1k_free": 0.5,
+  "store_pool_size": 4,
+  "store_median_usd_per_1k": 5.5,
+  "store_min_usd_per_1k": 0.45,
+  "we_are_below_median": true,
+  "competitors_cheaper_than_us": 0
+ },
+ {
+  "our_slug": "eu-vies-vat-iban-invoice-validator",
+  "category": "eu-vies-validator",
+  "our_usd_per_1k_gold": 2.16,
+  "our_usd_per_1k_free": 3.0,
+  "store_pool_size": 3,
+  "store_median_usd_per_1k": 4.0,
+  "store_min_usd_per_1k": 3.0,
+  "we_are_below_median": true,
+  "competitors_cheaper_than_us": 0
+ },
+ {
+  "our_slug": "github-repo-contributors-leads-extractor",
+  "category": "github-contributors",
+  "our_usd_per_1k_gold": 0.49,
+  "our_usd_per_1k_free": 0.6,
+  "store_pool_size": 12,
+  "store_median_usd_per_1k": 0.68,
+  "store_min_usd_per_1k": 0.1,
+  "we_are_below_median": true,
+  "competitors_cheaper_than_us": 5
+ },
+ {
+  "our_slug": "hacker-news-jobs-posts-comments-scraper",
+  "category": "hacker-news-scraper",
+  "our_usd_per_1k_gold": 0.18,
+  "our_usd_per_1k_free": 0.25,
+  "store_pool_size": 20,
+  "store_median_usd_per_1k": 1.34,
+  "store_min_usd_per_1k": 0.24,
+  "we_are_below_median": true,
+  "competitors_cheaper_than_us": 0
+ },
+ {
+  "our_slug": "iso-20022-xml-payment-validator",
+  "category": "iso-20022-validator",
+  "our_usd_per_1k_gold": 2.88,
+  "our_usd_per_1k_free": 4.0,
+  "store_pool_size": 0,
+  "store_median_usd_per_1k": null,
+  "store_min_usd_per_1k": null,
+  "we_are_below_median": false,
+  "competitors_cheaper_than_us": 0
+ },
+ {
+  "our_slug": "osv-kev-sbom-supply-chain-auditor",
+  "category": "osv-sbom-auditor",
+  "our_usd_per_1k_gold": 2.88,
+  "our_usd_per_1k_free": 4.0,
+  "store_pool_size": 7,
+  "store_median_usd_per_1k": 6.0,
+  "store_min_usd_per_1k": 1.0,
+  "we_are_below_median": true,
+  "competitors_cheaper_than_us": 2
+ },
+ {
+  "our_slug": "remote-jobs-aggregator-remotive-arbeitnow",
+  "category": "remote-jobs",
+  "our_usd_per_1k_gold": 0.4,
+  "our_usd_per_1k_free": 0.55,
+  "store_pool_size": 13,
+  "store_median_usd_per_1k": 2.0,
+  "store_min_usd_per_1k": 0.08,
+  "we_are_below_median": true,
+  "competitors_cheaper_than_us": 1
+ },
+ {
+  "our_slug": "sec-edgar-insider-form4-8k-filings-tracker",
+  "category": "sec-form4",
+  "our_usd_per_1k_gold": 0.5,
+  "our_usd_per_1k_free": 0.7,
+  "store_pool_size": 7,
+  "store_median_usd_per_1k": 2.0,
+  "store_min_usd_per_1k": 0.1,
+  "we_are_below_median": true,
+  "competitors_cheaper_than_us": 2
+ },
+ {
+  "our_slug": "sec-edgar-xbrl-financials-ratios",
+  "category": "sec-xbrl",
+  "our_usd_per_1k_gold": 1.99,
+  "our_usd_per_1k_free": 2.5,
+  "store_pool_size": 7,
+  "store_median_usd_per_1k": 2.0,
+  "store_min_usd_per_1k": 0.4,
+  "we_are_below_median": true,
+  "competitors_cheaper_than_us": 5
+ },
+ {
+  "our_slug": "shopify-store-products-prices-scraper",
+  "category": "shopify-products",
+  "our_usd_per_1k_gold": 0.32,
+  "our_usd_per_1k_free": 0.45,
+  "store_pool_size": 17,
+  "store_median_usd_per_1k": 1.8,
+  "store_min_usd_per_1k": 0.65,
+  "we_are_below_median": true,
+  "competitors_cheaper_than_us": 0
+ },
+ {
+  "our_slug": "website-email-phone-social-tech-extractor",
+  "category": "website-contact-extractor",
+  "our_usd_per_1k_gold": 0.58,
+  "our_usd_per_1k_free": 0.8,
+  "store_pool_size": 15,
+  "store_median_usd_per_1k": 3.5,
+  "store_min_usd_per_1k": 1.0,
+  "we_are_below_median": true,
+  "competitors_cheaper_than_us": 0
+ },
+ {
+  "our_slug": "ai-agent-x402-mcp-llms-txt-auditor",
+  "category": "ai-agent-auditor",
+  "our_usd_per_1k_gold": 3.6,
+  "our_usd_per_1k_free": 5.0,
+  "store_pool_size": 7,
+  "store_median_usd_per_1k": 50.0,
+  "store_min_usd_per_1k": 10.0,
+  "we_are_below_median": true,
+  "competitors_cheaper_than_us": 0
+ }
+]
