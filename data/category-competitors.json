@@ -1,0 +1,302 @@
+[
+ {
+  "category": "ats-jobs-scraper",
+  "our_slug": "ats-jobs-scraper-greenhouse-lever-ashby",
+  "our_gold": 0.65,
+  "pool_n": 19,
+  "pool_total": 20,
+  "median_usd_per_1k": 1.455,
+  "n_cheaper_than_us": 2,
+  "cheapest_competitor": {
+   "username": "bujhmml",
+   "name": "ats-jobs-scraper",
+   "title": "Job Postings Scraper - Greenhouse, Lever & Ashby (Multi-ATS)",
+   "event": "Job",
+   "per1k_gold": 0.4,
+   "per1k_free": 0.4,
+   "totalUsers": 31,
+   "totalRuns": 769,
+   "rating": 0
+  }
+ },
+ {
+  "category": "bulk-email-verifier",
+  "our_slug": "bulk-email-verifier-mx-spf-dmarc",
+  "our_gold": 0.35,
+  "pool_n": 19,
+  "pool_total": 19,
+  "median_usd_per_1k": 0.7,
+  "n_cheaper_than_us": 2,
+  "cheapest_competitor": {
+   "username": "sumitr_mardy",
+   "name": "email-verifier",
+   "title": "Email Verifier & Validator - Bulk Email Checker",
+   "event": "Email verified",
+   "per1k_gold": 0.25,
+   "per1k_free": 0.4,
+   "totalUsers": 171,
+   "totalRuns": 1540,
+   "rating": 0
+  }
+ },
+ {
+  "category": "domain-dns-auditor",
+  "our_slug": "domain-dns-spf-dmarc-ssl-security-auditor",
+  "our_gold": 0.32,
+  "pool_n": 9,
+  "pool_total": 19,
+  "median_usd_per_1k": 1.275,
+  "n_cheaper_than_us": 0,
+  "cheapest_competitor": {
+   "username": "datascraperes",
+   "name": "bulk-domain-rating-checker",
+   "title": "Bulk Domain Rating Checker",
+   "event": "Domain Rating result",
+   "per1k_gold": 0.375,
+   "per1k_free": 0.5,
+   "totalUsers": 546,
+   "totalRuns": 48702,
+   "rating": 0
+  }
+ },
+ {
+  "category": "evm-token-scanner",
+  "our_slug": "evm-token-honeypot-dex-liquidity-scanner",
+  "our_gold": 0.36,
+  "pool_n": 9,
+  "pool_total": 19,
+  "median_usd_per_1k": 7.5,
+  "n_cheaper_than_us": 0,
+  "cheapest_competitor": {
+   "username": "scrapersdelight",
+   "name": "pumpfun-token-scraper",
+   "title": "Pump.fun Token Scraper - New Launches, Bonding Curve & Holders",
+   "event": "Token row",
+   "per1k_gold": 0.45,
+   "per1k_free": 0.45,
+   "totalUsers": 30,
+   "totalRuns": 71408,
+   "rating": 0
+  }
+ },
+ {
+  "category": "eu-vies-validator",
+  "our_slug": "eu-vies-vat-iban-invoice-validator",
+  "our_gold": 2.16,
+  "pool_n": 17,
+  "pool_total": 20,
+  "median_usd_per_1k": 0.8,
+  "n_cheaper_than_us": 13,
+  "cheapest_competitor": {
+   "username": "api_factory",
+   "name": "whatsapp-number-validator-single-and-bulk",
+   "title": "WhatsApp Number Validator (Single and Bulk)",
+   "event": "result",
+   "per1k_gold": 0.15,
+   "per1k_free": 0.15,
+   "totalUsers": 1550,
+   "totalRuns": 1242929,
+   "rating": 3.267572030247796
+  }
+ },
+ {
+  "category": "github-contributors",
+  "our_slug": "github-repo-contributors-leads-extractor",
+  "our_gold": 0.54,
+  "pool_n": 15,
+  "pool_total": 20,
+  "median_usd_per_1k": 0.87,
+  "n_cheaper_than_us": 5,
+  "cheapest_competitor": {
+   "username": "lexxer",
+   "name": "x-ads-repository-monitor",
+   "title": "X Ads Repository Scraper & Competitor Monitor",
+   "event": "Emitted ad or campaign change",
+   "per1k_gold": 0.1,
+   "per1k_free": 0.1,
+   "totalUsers": 66,
+   "totalRuns": 1784,
+   "rating": 0
+  }
+ },
+ {
+  "category": "hacker-news-scraper",
+  "our_slug": "hacker-news-jobs-posts-comments-scraper",
+  "our_gold": 0.18,
+  "pool_n": 20,
+  "pool_total": 20,
+  "median_usd_per_1k": 1.338,
+  "n_cheaper_than_us": 0,
+  "cheapest_competitor": {
+   "username": "thedoor",
+   "name": "facebook-comment-scraper",
+   "title": "Facebook Comments Scraper 🔥$0.25/1K: Posts, Reels, Videos",
+   "event": "result",
+   "per1k_gold": 0.24,
+   "per1k_free": 0.25,
+   "totalUsers": 1958,
+   "totalRuns": 495363,
+   "rating": 4.948993258974843
+  }
+ },
+ {
+  "category": "iso-20022-validator",
+  "our_slug": "iso-20022-xml-payment-validator",
+  "our_gold": 2.88,
+  "pool_n": 20,
+  "pool_total": 20,
+  "median_usd_per_1k": 0.927,
+  "n_cheaper_than_us": 16,
+  "cheapest_competitor": {
+   "username": "api_factory",
+   "name": "whatsapp-number-validator-single-and-bulk",
+   "title": "WhatsApp Number Validator (Single and Bulk)",
+   "event": "result",
+   "per1k_gold": 0.15,
+   "per1k_free": 0.15,
+   "totalUsers": 1550,
+   "totalRuns": 1242929,
+   "rating": 3.267572030247796
+  }
+ },
+ {
+  "category": "osv-sbom-auditor",
+  "our_slug": "osv-kev-sbom-supply-chain-auditor",
+  "our_gold": 2.88,
+  "pool_n": 4,
+  "pool_total": 18,
+  "median_usd_per_1k": 0.9,
+  "n_cheaper_than_us": 3,
+  "cheapest_competitor": {
+   "username": "memo23",
+   "name": "importyeti-scraper",
+   "title": "ImportYeti Scraper — Bills of Lading, Suppliers & HS Codes",
+   "event": "Record scraped",
+   "per1k_gold": 0.64,
+   "per1k_free": 0.8,
+   "totalUsers": 176,
+   "totalRuns": 5355,
+   "rating": 0
+  }
+ },
+ {
+  "category": "remote-jobs",
+  "our_slug": "remote-jobs-aggregator-remotive-arbeitnow",
+  "our_gold": 0.4,
+  "pool_n": 15,
+  "pool_total": 20,
+  "median_usd_per_1k": 1.69,
+  "n_cheaper_than_us": 1,
+  "cheapest_competitor": {
+   "username": "tsutseisoftware",
+   "name": "polish-jobs-aggregator",
+   "title": "Polish Jobs Aggregator (from $0.48/1K): Pracuj.pl & 9 more",
+   "event": "Job (aggregation)",
+   "per1k_gold": 0.08,
+   "per1k_free": 0.12,
+   "totalUsers": 34,
+   "totalRuns": 363,
+   "rating": 0
+  }
+ },
+ {
+  "category": "sec-form4",
+  "our_slug": "sec-edgar-insider-form4-8k-filings-tracker",
+  "our_gold": 0.5,
+  "pool_n": 9,
+  "pool_total": 19,
+  "median_usd_per_1k": 2.0,
+  "n_cheaper_than_us": 2,
+  "cheapest_competitor": {
+   "username": "johnvc",
+   "name": "earnings-call-transcript-api",
+   "title": "Earnings Call Transcript API - SEC 8-K Filings Parser & Monitor",
+   "event": "Record returned",
+   "per1k_gold": 0.1,
+   "per1k_free": 0.116,
+   "totalUsers": 52,
+   "totalRuns": 2531,
+   "rating": 5
+  }
+ },
+ {
+  "category": "sec-xbrl",
+  "our_slug": "sec-edgar-xbrl-financials-ratios",
+  "our_gold": 3.6,
+  "pool_n": 8,
+  "pool_total": 20,
+  "median_usd_per_1k": 2.75,
+  "n_cheaper_than_us": 5,
+  "cheapest_competitor": {
+   "username": "constructive_calm",
+   "name": "sec-edgar-scraper",
+   "title": "SEC EDGAR Scraper - 10-K, 8-K, Form 4, 13F & XBRL",
+   "event": "Filing fetched",
+   "per1k_gold": 0.4,
+   "per1k_free": 0.4,
+   "totalUsers": 98,
+   "totalRuns": 3650,
+   "rating": 5.000000000000001
+  }
+ },
+ {
+  "category": "shopify-products",
+  "our_slug": "shopify-store-products-prices-scraper",
+  "our_gold": 0.32,
+  "pool_n": 18,
+  "pool_total": 20,
+  "median_usd_per_1k": 1.895,
+  "n_cheaper_than_us": 0,
+  "cheapest_competitor": {
+   "username": "trovevault",
+   "name": "shopify-products-scraper",
+   "title": "Shopify Products Scraper",
+   "event": "Product",
+   "per1k_gold": 0.65,
+   "per1k_free": 0.9,
+   "totalUsers": 1087,
+   "totalRuns": 19034,
+   "rating": 5
+  }
+ },
+ {
+  "category": "website-contact-extractor",
+  "our_slug": "website-email-phone-social-tech-extractor",
+  "our_gold": 0.58,
+  "pool_n": 15,
+  "pool_total": 20,
+  "median_usd_per_1k": 3.5,
+  "n_cheaper_than_us": 0,
+  "cheapest_competitor": {
+   "username": "scrapersdelight",
+   "name": "website-contact-scraper",
+   "title": "Website Contact Scraper — Bulk Email, Phone & Social Finder",
+   "event": "Per website with contacts found",
+   "per1k_gold": 1.0,
+   "per1k_free": 1.0,
+   "totalUsers": 37,
+   "totalRuns": 404,
+   "rating": 0
+  }
+ },
+ {
+  "category": "ai-agent-auditor",
+  "our_slug": "ai-agent-x402-mcp-llms-txt-auditor",
+  "our_gold": 3.6,
+  "pool_n": 11,
+  "pool_total": 20,
+  "median_usd_per_1k": 20.0,
+  "n_cheaper_than_us": 4,
+  "cheapest_competitor": {
+   "username": "johnvc",
+   "name": "google-events-api---access-google-events-data",
+   "title": "Google Events | Scrape Google Events for AI Agents",
+   "event": "result",
+   "per1k_gold": 0.01,
+   "per1k_free": 0.01,
+   "totalUsers": 388,
+   "totalRuns": 32801,
+   "rating": 4.999999999999999
+  }
+ }
+]
